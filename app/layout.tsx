@@ -4,7 +4,7 @@ import { site } from "@/lib/content";
 
 const title = "Nisamudheen A | Parking Operations Manager | Dubai UAE";
 const description =
-  "Professional portfolio of Nisamudheen A, an experienced Parking Operations Manager specializing in smart parking technology, ANPR/AMPR systems, ticketless parking, valet operations, and multi-site parking management in the UAE.";
+  "Professional portfolio of Nisamudheen A, an experienced Parking Operations Manager specializing in smart parking technology, ANPR systems, ticketless parking, valet operations, and multi-site parking management in the UAE.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -13,7 +13,6 @@ export const metadata: Metadata = {
   keywords: [
     "Parking Operations Manager Dubai",
     "Parking Management UAE",
-    "Assistant Manager Parking Services",
     "Valet Parking Operations",
     "Smart Parking Systems",
     "ANPR Parking Systems",

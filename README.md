@@ -27,17 +27,9 @@ All editable details are in **`lib/content.ts`**:
 Put your CV in `public/` named exactly **`Nisamudheen-A-Parking-Operations-CV.pdf`**. The "Download CV" buttons appear automatically when the file exists and are hidden when it does not. No code change needed.
 
 ### Images
-Drop files into `public/images/` using these names (JPG, ideally 1600px wide or more). Missing images fall back to an elegant dark panel.
+The site ships with four illustrated scenes in `public/images/` (`hero.svg`, `hospitality.svg`, `mall.svg`, `commercial.svg`) and your portrait (`portrait.jpg`).
 
-| File | Used for |
-| --- | --- |
-| `portrait.jpg` | Hero portrait (your photo is already included) |
-| `hero.jpg` | Optional faint hero background (luxury hotel driveway) |
-| `hospitality.jpg` | Luxury Hospitality card |
-| `mall.jpg` | Shopping Malls card |
-| `commercial.jpg` | Commercial Facilities card |
-
-Use only images you own or that are licensed for web use (for example Unsplash or Pexels). Filenames can be changed in `imageFiles` inside `lib/content.ts`.
+To use real photos instead, add JPG files to `public/images/` and change the file names in `imageFiles` inside `lib/content.ts` (for example `hospitality: "hotel-valet.jpg"`). Use only images you own or that are licensed for web use (Unsplash, Pexels).
 
 ## Deploy on Vercel (free)
 
@@ -49,3 +41,6 @@ Use only images you own or that are licensed for web use (for example Unsplash o
 ## Notes
 - The contact section uses direct call, email and WhatsApp links (no backend form).
 - Statistics are approximate and self-reported, and are labelled as such on the page.
+
+## Photo credits
+Car park photographs are from Unsplash (free licence): Sean Nufer, John Matychuk, Laryssa Ares and Hamza Erbay.

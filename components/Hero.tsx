@@ -9,9 +9,9 @@ export function Hero({ cvHref }: { cvHref: string | null }) {
   return (
     <section id="home" className="relative overflow-hidden bg-navy pt-16">
       {heroBg && (
-        <Image src={heroBg} alt="" fill priority sizes="100vw" className="object-cover opacity-20" />
+        <Image src={heroBg} alt="" fill priority sizes="100vw" className="object-cover opacity-50" />
       )}
-      <div className="absolute inset-0 bg-gradient-to-b from-navy/60 via-navy/80 to-navy" aria-hidden="true" />
+      <div className="absolute inset-0 bg-gradient-to-r from-navy via-navy/85 to-navy/30" aria-hidden="true" />
 
       <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-5 py-16 md:grid-cols-[1.15fr_0.85fr] md:py-24">
         <div>
@@ -87,7 +87,7 @@ export function Hero({ cvHref }: { cvHref: string | null }) {
           </div>
 
           <div className="absolute -left-4 bottom-16 flex items-center gap-2 rounded-xl border border-gold/30 bg-charcoal/95 px-3 py-2 text-xs text-ivory shadow-lg sm:-left-8">
-            <ScanLine size={16} className="text-gold" aria-hidden="true" /> ANPR / AMPR
+            <ScanLine size={16} className="text-gold" aria-hidden="true" /> ANPR
           </div>
           <div className="absolute -right-2 top-20 flex items-center gap-2 rounded-xl border border-gold/30 bg-charcoal/95 px-3 py-2 text-xs text-ivory shadow-lg sm:-right-6">
             <KeyRound size={16} className="text-gold" aria-hidden="true" /> Valet Operations

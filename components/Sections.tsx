@@ -22,13 +22,14 @@ const wrap = "mx-auto max-w-6xl px-5";
 
 /* ───────── ABOUT ───────── */
 export function About() {
+  const aboutImg = getImage("about");
   return (
     <section id="about" className="bg-ivory py-20 text-navy">
       <div className={wrap}>
         <Reveal>
           <Heading eyebrow="Professional Overview" title="Operational Leadership Meets Smart Parking Technology." light />
         </Reveal>
-        <div className="grid gap-10 md:grid-cols-2">
+        <div className="grid items-start gap-10 md:grid-cols-[1fr_1fr_0.7fr]">
           <Reveal className="space-y-4 leading-relaxed text-navy/80">
             <p>I am an experienced Parking Operations Manager with nearly 10 years of practical industry experience in Dubai.</p>
             <p>
@@ -43,7 +44,7 @@ export function About() {
           <Reveal delay={100} className="space-y-4 leading-relaxed text-navy/80">
             <p>
               My experience covers the complete operational environment, from managing attendants and parking facilities
-              to monitoring automated barrier systems, ANPR/AMPR technology, ticketless parking solutions, and integrated
+              to monitoring automated barrier systems, ANPR technology, ticketless parking solutions, and integrated
               parking platforms.
             </p>
             <p>
@@ -51,6 +52,13 @@ export function About() {
               operational discipline, reliable technology, proactive leadership, safety, and a seamless customer experience.
             </p>
           </Reveal>
+          {aboutImg && (
+            <Reveal delay={200} className="hidden md:block">
+              <div className="relative aspect-[3/4] overflow-hidden rounded-2xl border border-gold/50">
+                <Image src={aboutImg} alt="Aerial view of a managed car park" fill sizes="(max-width: 768px) 0px, 280px" className="object-cover" />
+              </div>
+            </Reveal>
+          )}
         </div>
 
         <dl className="mt-14 grid grid-cols-2 gap-4 lg:grid-cols-4">
@@ -115,6 +123,7 @@ export function Experience() {
 
 /* ───────── TECHNOLOGY ───────── */
 export function Technology() {
+  const techImg = getImage("technology");
   return (
     <section id="technology" className="bg-charcoal py-20">
       <div className={wrap}>
@@ -125,6 +134,14 @@ export function Technology() {
             sub="Practical Experience Across Automated Parking Infrastructure, Vehicle Recognition, and Integrated Parking Management."
           />
         </Reveal>
+        {techImg && (
+          <Reveal>
+            <div className="relative mb-10 h-56 overflow-hidden rounded-2xl border border-gold/25 sm:h-72">
+              <Image src={techImg} alt="Multi-level car park with automated space guidance sensors" fill sizes="(max-width: 1152px) 100vw, 1152px" className="object-cover" />
+              <div className="absolute inset-0 bg-gradient-to-t from-navy/70 via-transparent to-transparent" aria-hidden="true" />
+            </div>
+          </Reveal>
+        )}
         <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {techCards.map((c, i) => (
             <Reveal key={c.title} delay={(i % 3) * 80}>
@@ -176,8 +193,8 @@ function IndustryCard({
   const img = getImage(imageKey);
   return (
     <article className={`relative overflow-hidden rounded-2xl border border-gold/20 bg-charcoal ${tall ? "min-h-[360px]" : "min-h-[260px]"}`}>
-      {img && <Image src={img} alt="" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover opacity-40" />}
-      <div className="absolute inset-0 bg-gradient-to-t from-navy via-navy/70 to-navy/30" aria-hidden="true" />
+      {img && <Image src={img} alt="" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover opacity-90" />}
+      <div className="absolute inset-0 bg-navy/55 bg-gradient-to-t from-navy via-navy/40 to-transparent" aria-hidden="true" />
       <div className="relative flex h-full flex-col justify-end p-6 sm:p-8">
         <div className="mb-3 text-gold">{icon}</div>
         <h3 className="font-serif text-2xl text-ivory">{title}</h3>
@@ -283,9 +300,12 @@ export function Expertise() {
 
 /* ───────── CAREER OBJECTIVE ───────── */
 export function Objective() {
+  const bg = getImage("hospitality");
   return (
-    <section className="bg-charcoal py-20">
-      <div className={`${wrap} text-center`}>
+    <section className="relative overflow-hidden bg-charcoal py-24">
+      {bg && <Image src={bg} alt="" fill sizes="100vw" className="object-cover opacity-40" />}
+      <div className="absolute inset-0 bg-navy/70" aria-hidden="true" />
+      <div className={`${wrap} relative text-center`}>
         <Reveal>
           <Target className="mx-auto mb-4 text-gold" size={30} aria-hidden="true" />
           <h2 className="mx-auto max-w-3xl font-serif text-3xl text-ivory sm:text-4xl">
@@ -302,12 +322,12 @@ export function Objective() {
               valet management, advanced parking technology, and an exceptional guest experience.
             </p>
           </div>
-          <div className="mx-auto mt-8 inline-block rounded-xl border border-gold/40 px-6 py-4">
-            <p className="text-xs uppercase tracking-widest text-gold">Target Opportunity</p>
-            <p className="mt-1 font-serif text-xl text-ivory">Assistant Manager – Parking Services</p>
-            <p className="text-sm text-silver">Wynn Al Marjan Island | Ras Al Khaimah, UAE</p>
-          </div>
-          <p className="mt-4 text-xs text-silver/70">A career aspiration; not an existing employment relationship or endorsement.</p>
+          <a
+            href="#contact"
+            className="mt-8 inline-block rounded-full bg-gold px-7 py-3 text-sm font-semibold text-navy transition hover:bg-ivory"
+          >
+            Get in Touch
+          </a>
         </Reveal>
       </div>
     </section>

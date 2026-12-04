@@ -13,7 +13,7 @@ export const site = {
   whatsapp: "971505694025",
   email: "nisamudheenap2024@gmail.com",
   linkedin: "", // [EDIT] paste your LinkedIn URL; leave empty to hide the icon
-  employmentDates: "[Add employment dates]", // [EDIT]
+  employmentDates: "2025 – Present", // [EDIT]
   cvFile: "Nisamudheen-A-Parking-Operations-CV.pdf", // put this file in /public
 };
 
@@ -21,10 +21,12 @@ export const site = {
 // placeholder is shown instead. Replace files without touching code.
 export const imageFiles = {
   portrait: "portrait.jpg",
-  hero: "hero.jpg", // luxury hotel driveway / valet
-  hospitality: "hospitality.jpg",
+  hero: "hero.svg", // luxury hotel driveway / valet
+  hospitality: "hospitality.svg",
   mall: "mall.jpg",
   commercial: "commercial.jpg",
+  technology: "technology.jpg", // parking garage banner
+  about: "about.jpg", // aerial car park
 };
 
 function exists(rel: string) {
@@ -47,7 +49,7 @@ export function cvAvailable(): boolean {
 export const stats = [
   { value: "Nearly 10 Years", label: "Industry Experience" },
   { value: "5–6", label: "Operational Sites" },
-  { value: "ANPR/AMPR", label: "Smart Parking Technology" },
+  { value: "ANPR", label: "Smart Parking Technology" },
   { value: "Multi-Sector", label: "Hospitality & Commercial Operations" },
 ];
 
@@ -105,7 +107,7 @@ export const responsibilities = [
     title: "Parking Equipment & Technical Management",
     items: [
       "Automated barrier systems",
-      "ANPR/AMPR cameras and vehicle recognition",
+      "ANPR cameras and vehicle recognition",
       "Ticketless parking technology",
       "Parking access control equipment",
       "Equipment troubleshooting and maintenance coordination",
@@ -130,7 +132,7 @@ export const responsibilities = [
 export const techCards = [
   {
     icon: "ScanLine",
-    title: "ANPR / AMPR Technology",
+    title: "ANPR Technology",
     text: "Automatic Number Plate Recognition and vehicle identification systems used for automated parking access and vehicle movement.",
   },
   {
@@ -194,7 +196,7 @@ export const capabilities = [
   {
     icon: "Cpu",
     title: "Technical Knowledge",
-    text: "Hands-on familiarity with ANPR/AMPR technology, automated barriers, ticketless parking, and parking software.",
+    text: "Hands-on familiarity with ANPR technology, automated barriers, ticketless parking, and parking software.",
   },
   {
     icon: "Users",
