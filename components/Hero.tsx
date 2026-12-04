@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { Mail, Phone, Linkedin, Download, ScanLine, KeyRound, Building2 } from "lucide-react";
+import { Mail, Phone, Linkedin, Download } from "lucide-react";
 import { site, getImage } from "@/lib/content";
 
 export function Hero({ cvHref }: { cvHref: string | null }) {
@@ -9,9 +9,9 @@ export function Hero({ cvHref }: { cvHref: string | null }) {
   return (
     <section id="home" className="relative overflow-hidden bg-navy pt-16">
       {heroBg && (
-        <Image src={heroBg} alt="" fill priority sizes="100vw" className="object-cover opacity-50" />
+        <Image src={heroBg} alt="" fill priority sizes="100vw" className="object-cover opacity-25" />
       )}
-      <div className="absolute inset-0 bg-gradient-to-r from-navy via-navy/85 to-navy/30" aria-hidden="true" />
+      <div className="absolute inset-0 bg-gradient-to-r from-navy via-navy/90 to-navy/75" aria-hidden="true" />
 
       <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-5 py-16 md:grid-cols-[1.15fr_0.85fr] md:py-24">
         <div>
@@ -70,7 +70,7 @@ export function Hero({ cvHref }: { cvHref: string | null }) {
 
         <div className="relative mx-auto w-full max-w-sm">
           <div className="absolute -inset-3 rounded-t-[999px] rounded-b-3xl border border-gold/40" aria-hidden="true" />
-          <div className="relative aspect-[4/5] overflow-hidden rounded-t-[999px] rounded-b-2xl bg-charcoal">
+          <div className="relative aspect-[4/5] overflow-hidden rounded-t-[999px] rounded-b-2xl bg-charcoal shadow-2xl shadow-black/40">
             {portrait ? (
               <Image
                 src={portrait}
@@ -84,16 +84,6 @@ export function Hero({ cvHref }: { cvHref: string | null }) {
               <div className="flex h-full items-center justify-center text-sm text-silver">[Add portrait: public/images/portrait.jpg]</div>
             )}
             <div className="absolute inset-0 bg-gradient-to-t from-navy/50 to-transparent" aria-hidden="true" />
-          </div>
-
-          <div className="absolute -left-4 bottom-16 flex items-center gap-2 rounded-xl border border-gold/30 bg-charcoal/95 px-3 py-2 text-xs text-ivory shadow-lg sm:-left-8">
-            <ScanLine size={16} className="text-gold" aria-hidden="true" /> ANPR
-          </div>
-          <div className="absolute -right-2 top-20 flex items-center gap-2 rounded-xl border border-gold/30 bg-charcoal/95 px-3 py-2 text-xs text-ivory shadow-lg sm:-right-6">
-            <KeyRound size={16} className="text-gold" aria-hidden="true" /> Valet Operations
-          </div>
-          <div className="absolute -right-2 bottom-4 flex items-center gap-2 rounded-xl border border-gold/30 bg-charcoal/95 px-3 py-2 text-xs text-ivory shadow-lg sm:-right-6">
-            <Building2 size={16} className="text-gold" aria-hidden="true" /> Multi-Site
           </div>
         </div>
       </div>
