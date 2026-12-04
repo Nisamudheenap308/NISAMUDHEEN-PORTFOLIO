@@ -24,7 +24,7 @@ export function Hero({ cvHref }: { cvHref: string | null }) {
             Driving Operational Excellence Through Smart Parking Technology, Team Leadership &amp; Exceptional Service.
           </p>
           <p className="mt-5 max-w-xl leading-relaxed text-silver">
-            Nearly a decade of hands-on experience managing multi-site parking operations, automated parking systems,
+            Hands-on experience managing multi-site parking operations, automated parking systems,
             valet services, and high-volume commercial and hospitality parking environments across the UAE.
           </p>
           <p className="mt-3 text-sm text-silver">Dubai, United Arab Emirates</p>

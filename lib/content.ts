@@ -47,7 +47,7 @@ export function cvAvailable(): boolean {
 }
 
 export const stats = [
-  { value: "Nearly 10 Years", label: "Industry Experience" },
+  { value: "Dubai, UAE", label: "Based in the UAE" },
   { value: "5–6", label: "Operational Sites" },
   { value: "ANPR", label: "Smart Parking Technology" },
   { value: "Multi-Sector", label: "Hospitality & Commercial Operations" },

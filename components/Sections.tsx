@@ -31,13 +31,13 @@ export function About() {
         </Reveal>
         <div className="grid items-start gap-10 md:grid-cols-[1fr_1fr_0.7fr]">
           <Reveal className="space-y-4 leading-relaxed text-navy/80">
-            <p>I am an experienced Parking Operations Manager with nearly 10 years of practical industry experience in Dubai.</p>
+            <p>I am an experienced Parking Operations Manager with practical, hands-on industry experience in Dubai.</p>
             <p>
               My professional background combines direct parking operations, multi-site management, staff supervision,
               customer service, and advanced parking technology.
             </p>
             <p>
-              At Omni Park Management Services, I oversee parking operations across approximately 5–6 active locations,
+              At OmnyPark Management Services, I oversee parking operations across approximately 5–6 active locations,
               including major shopping malls, luxury hotels, and commercial properties.
             </p>
           </Reveal>
@@ -87,7 +87,7 @@ export function Experience() {
         </Reveal>
         <Reveal>
           <div className="mb-10 rounded-2xl border border-gold/25 bg-charcoal p-6 sm:p-8">
-            <p className="text-sm uppercase tracking-widest text-gold">Omni Park Management Services – UAE</p>
+            <p className="text-sm uppercase tracking-widest text-gold">OmnyPark Management Services – UAE</p>
             <h3 className="mt-1 font-serif text-2xl text-ivory">Operations Manager</h3>
             <p className="mt-1 text-sm text-silver">{site.employmentDates}</p>
             <p className="mt-4 max-w-3xl leading-relaxed text-silver">
@@ -314,7 +314,7 @@ export function Objective() {
           <div className="mx-auto mt-4 h-px w-16 bg-gold" aria-hidden="true" />
           <div className="mx-auto mt-6 max-w-3xl space-y-4 leading-relaxed text-silver">
             <p>
-              I am interested in contributing my nearly 10 years of parking operations experience, technical
+              I am interested in contributing my parking operations experience, technical
               understanding, and operational leadership to an established luxury hospitality organization.
             </p>
             <p>
