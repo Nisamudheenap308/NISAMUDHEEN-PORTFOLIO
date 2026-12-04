@@ -68,22 +68,21 @@ export function Hero({ cvHref }: { cvHref: string | null }) {
           </ul>
         </div>
 
-        <div className="relative mx-auto w-full max-w-sm">
-          <div className="absolute -inset-3 rounded-t-[999px] rounded-b-3xl border border-gold/40" aria-hidden="true" />
-          <div className="relative aspect-[4/5] overflow-hidden rounded-t-[999px] rounded-b-2xl bg-charcoal shadow-2xl shadow-black/40">
+        <div className="relative mx-auto h-52 w-52 sm:h-60 sm:w-60">
+          <div className="absolute -inset-2 rounded-full border border-gold/50" aria-hidden="true" />
+          <div className="relative h-full w-full overflow-hidden rounded-full bg-charcoal ring-4 ring-gold/80 shadow-2xl shadow-black/40">
             {portrait ? (
               <Image
                 src={portrait}
                 alt="Portrait of Nisamudheen A"
                 fill
                 priority
-                sizes="(max-width: 768px) 80vw, 380px"
-                className="object-cover object-top"
+                sizes="240px"
+                className="scale-125 object-cover object-[50%_20%]"
               />
             ) : (
-              <div className="flex h-full items-center justify-center text-sm text-silver">[Add portrait: public/images/portrait.jpg]</div>
+              <div className="flex h-full items-center justify-center px-4 text-center text-xs text-silver">[Add portrait: public/images/portrait.jpg]</div>
             )}
-            <div className="absolute inset-0 bg-gradient-to-t from-navy/50 to-transparent" aria-hidden="true" />
           </div>
         </div>
       </div>
